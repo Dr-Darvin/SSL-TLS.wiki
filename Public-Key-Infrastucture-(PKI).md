@@ -10,6 +10,13 @@ Certificate containts it's identity and public key
 1. Certificate Template : Blueprint used when issuing certificates
 1. Certificate : Contains subject name(to whom this is issued either website or user),signature of CA, expiry information,public key
 
+## CA and RA 
+
+There are 2 types 
+1. Singe tire : where all certs are created and maintained by one CA
+1. multi tire : couple of RA are created below CA and those RA's manage certificates
+
+
 
 
   
