@@ -40,7 +40,7 @@ There are 2 types
 
 * Can be used for multiple DNS second level domains via subject alternative name
 * Certificate is issued to top level domain.
-  EX: *.fakecorp.org can be used for europe.fakecorp.org , canada.fakecorp.org , chaina.fakecorp.org etc.. 
+  * EX: *.fakecorp.org can be used for europe.fakecorp.org , canada.fakecorp.org , chaina.fakecorp.org etc.. 
 
 
 
