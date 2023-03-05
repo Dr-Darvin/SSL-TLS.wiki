@@ -66,24 +66,31 @@ Devices first download the certificate of the server which include public key. I
 
 Can use openssl protocol
 
-Install openssl
+1.Install openssl
+
 `apt install openssl `
 
-Create a private key for root CA
+2.Create a private key for root CA
+
 `openssl genrsa -aes256 -out ca-key.pem 4096`
 
-Generate public CA certificate 
+3.Generate public CA certificate 
+
 `openssl req -new -x509 -sha256 -days 365 -key ca-key.pem -out ca.pem`
 
 ## Generate Certs using openssl
 
 1.Create RSA key
+
 `openssl genrsa -out cert-key.pem 4096`
 
+
 2.Create a Certificate Signing Request (CSR)
+
 `openssl req -new -key cert-key.pem -out cert.csr`
 
 3.Create the Certificate 
+
 `openssl x509 -req -days 365 -in cert.csr -CA ca.pem -CAkey ca-key.pem -out cert.pem`
 
 
