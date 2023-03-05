@@ -1,4 +1,4 @@
-# Welcome to the SSL-TLS wiki!
+# About
 
 
 SSL (Secure Socket Layer) is a protocol used to secure the connection between 2 entities.
