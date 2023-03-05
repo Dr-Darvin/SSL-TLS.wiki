@@ -18,10 +18,34 @@ There are 2 types
 
 * They have longer validity perids than other certs.
 * They can issue, renew, revoke certs and publish CRL.
-* Root CA provides certs to below hosts
-* There is a chain of trust
-      1. CA must be trusted authority(public one)
-      1. Certificate contain digital signature of the CA
+* Root CA provides certs to below host.s
+* There is a chain of trust from host to the root CA.
+
+## PKI Certificates
+
+* Issued for users, devices, applications
+* They can be stored in devices like smartphones & computers, smart cards.
+* They can be used for file encryption and for securing network traffic using SSL.
+
+## Contents of PKI Certs
+
+* Version Number
+* Serial Number
+* CA's digital signature and algorithm used.
+* Validity period.
+* Subject to which the certificate is issued
+* Public key
+
+## Wildcard SSl/TLS Certs
+
+* Can be used for multiple DNS second level domains via subject alternative name
+* Certificate is issued to top level domain.
+  EX: *.fakecorp.org can be used for europe.fakecorp.org , canada.fakecorp.org , chaina.fakecorp.org etc.. 
+
+
+
+
+
 
 
       
