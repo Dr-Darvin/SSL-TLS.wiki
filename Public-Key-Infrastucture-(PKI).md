@@ -20,8 +20,10 @@ There are 2 types
 * They can issue, renew, revoke certs and publish CRL.
 * Root CA provides certs to below hosts
 * There is a chain of trust
-      CA must be trusted authority(public one)
-      Certificate contain digital signature of the CA
+      1. CA must be trusted authority(public one)
+      1. Certificate contain digital signature of the CA
+
+
       
 
 
