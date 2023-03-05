@@ -40,7 +40,51 @@ There are 2 types
 
 * Can be used for multiple DNS second level domains via subject alternative name
 * Certificate is issued to top level domain.
-  * EX: *.fakecorp.org can be used for europe.fakecorp.org , canada.fakecorp.org , chaina.fakecorp.org etc.. 
+* EX: "*.fakecorp.org" can be used for europe.fakecorp.org , canada.fakecorp.org , chaina.fakecorp.org etc.. 
+
+## Online Certificate Status Protocol (OCSP)
+Protocol which is used to validate the certificate.
+* Works as follows.
+1. Server sends the certificate to the client
+1. Client query an OCSP request to CA and CA query it from CRL servers
+1. CA send the validity to client
+
+Devices first download the certificate of the server which include public key. It's pinned locally. Key pinning works as trust on first use (TOFU).
+
+## PKI Lifecycle 
+
+1. Certificate request
+1. Certificate issuance
+1. Certificate usage
+1. Certificate revocation
+1. Certificate renewal
+
+## How to install CA on Active Directory
+[Install CA on windows AD](https://www.manageengine.com/products/active-directory-audit/kb/how-to/how-to-install-ssl-certificates-in-active-directory.html)
+
+## How to install CA on Linux
+
+Can use openssl protocol
+
+Install openssl
+`apt install openssl `
+
+Create a private key for root CA
+`openssl genrsa -aes256 -out ca-key.pem 4096`
+
+Generate public CA certificate 
+`openssl req -new -x509 -sha256 -days 365 -key ca-key.pem -out ca.pem`
+
+## Generate Certs using openssl
+
+1.Create RSA key
+`openssl genrsa -out cert-key.pem 4096`
+
+2.Create a Certificate Signing Request (CSR)
+`openssl req -new -key cert-key.pem -out cert.csr`
+
+3.Create the Certificate 
+`openssl x509 -req -days 365 -in cert.csr -CA ca.pem -CAkey ca-key.pem -out cert.pem`
 
 
 
@@ -48,7 +92,9 @@ There are 2 types
 
 
 
-      
+
+
+
 
 
 
@@ -56,7 +102,3 @@ There are 2 types
 
 
   
-  
-
-
- 
