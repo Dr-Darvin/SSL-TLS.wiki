@@ -16,6 +16,16 @@ There are 2 types
 1. Singe tire : where all certs are created and maintained by one CA
 1. multi tire : couple of RA are created below CA and those RA's manage certificates
 
+* They have longer validity perids than other certs.
+* They can issue, renew, revoke certs and publish CRL.
+* Root CA provides certs to below hosts
+* There is a chain of trust
+      CA must be trusted authority(public one)
+      Certificate contain digital signature of the CA
+      
+
+
+
 
 
 
