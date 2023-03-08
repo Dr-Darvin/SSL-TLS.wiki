@@ -13,3 +13,7 @@ Boolean ---> True False
 
 Null    ---> null
 
+Array  ---> ["Hello","World"] [1,2,3]
+
+Objects---> {"key":"value"} {"age":25}
+
