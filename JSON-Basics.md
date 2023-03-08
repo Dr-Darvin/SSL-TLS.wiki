@@ -17,3 +17,22 @@ Array  ---> ["Hello","World"] [1,2,3]
 
 Objects---> {"key":"value"} {"age":25}
 
+## Sample Json file
+
+{
+
+"name": "max",
+
+"age":35,
+
+"isMale":true,
+
+"games":["football" ,"Cricket","Golf"]
+
+}
+
+## Json Array Object
+[
+{
+}
+]
